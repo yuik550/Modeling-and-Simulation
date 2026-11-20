@@ -1,4 +1,4 @@
-# Single-server-queue-Modeling-and-Simulation-
+
 A simulation of a single-server queueing system, written in Python.
 Assignment 1, Modeling and Simulation, Future University in Egypt.
 
